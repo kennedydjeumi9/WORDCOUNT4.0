@@ -1,4 +1,4 @@
-EADME — Word Count 4.0
+README — Word Count 4.0
 What it does
 Counts how many times a word appears in a text file or every file in a folder.
 Results are printed to the terminal and saved to wordcount_results.csv.
